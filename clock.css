@@ -1,0 +1,17 @@
+body{
+    background-image: url(wallhaven.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#container-clock{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 600px;
+}
+#clock{
+    font-size: 50px;
+    font-family:'Times New Roman', Times, serif;
+    text-align: center;
+}
